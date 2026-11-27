@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Always shown in the top bar as an icon -->
+    <item
+        android:id="@+id/settings"
+        android:icon="@drawable/settings"
+        android:title="SETTINGS"
+        app:showAsAction="always" />
+
+    <!-- Shown in the bar only if there is room, with its title -->
+    <item
+        android:id="@+id/about"
+        android:icon="@drawable/about"
+        android:title="ABOUT"
+        app:showAsAction="ifRoom|withText" />
+
+    <!-- Never in the bar, always in the three-dot overflow -->
+    <item
+        android:id="@+id/exit"
+        android:icon="@drawable/exit"
+        android:title="EXIT"
+        app:showAsAction="never" />
+
+</menu>
